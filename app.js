@@ -396,6 +396,7 @@ function run(S) {
       if ($("#aQ")) $("#aQ").addEventListener("input", function () { st.q = this.value; st.n = per; paint(); });
       paint();
       document.title = (A.title || "Artikel") + " | " + S.name;
+      setMeta(null, "/artikel");
     }
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-lynk]"), function (a) { a.href = S.lynk; });
